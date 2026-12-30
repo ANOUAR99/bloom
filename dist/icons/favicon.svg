@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF7E9"/>
+      <stop offset="55%" stop-color="#F8D7E8"/>
+      <stop offset="100%" stop-color="#E5DDF7"/>
+    </linearGradient>
+    <linearGradient id="petalMain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7B3D2"/>
+      <stop offset="100%" stop-color="#D88AB5"/>
+    </linearGradient>
+    <linearGradient id="petalCenter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF0F7"/>
+      <stop offset="100%" stop-color="#F29EC8"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#bg)"/>
+  <!-- Stem -->
+  <path d="M64 102 Q64 78 64 60" stroke="#78A885" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <!-- Left leaf -->
+  <path d="M63 92 C43 90 32 76 38 66 C49 67 60 79 63 92 Z" fill="#9ECBA8" stroke="#6E9D7A" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Right leaf -->
+  <path d="M65 86 C85 84 96 70 90 60 C79 61 68 73 65 86 Z" fill="#8CC098" stroke="#6E9D7A" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Outer tulip petals -->
+  <path d="M41 62 C32 42 40 20 53 18 C57 31 60 40 64 44 C68 40 71 31 75 18 C88 20 96 42 87 62 C79 73 49 73 41 62 Z" fill="url(#petalMain)" stroke="#BA6794" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Center tulip petal -->
+  <path d="M51 64 C47 46 53 26 64 16 C75 26 81 46 77 64 C71 71 57 71 51 64 Z" fill="url(#petalCenter)" stroke="#BA6794" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Highlight -->
+  <ellipse cx="59" cy="36" rx="4" ry="9" fill="#FFFFFF" opacity="0.65" transform="rotate(-10 59 36)"/>
+</svg>

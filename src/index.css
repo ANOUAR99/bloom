@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    background-color: #fff9fc;
+    color: #594454;
+    font-family: 'Nunito', ui-rounded, system-ui, sans-serif;
+    overscroll-behavior-y: contain;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Quicksand', ui-rounded, system-ui, sans-serif;
+  }
+
+  button,
+  [role='button'],
+  input,
+  select,
+  textarea {
+    font-family: inherit;
+  }
+}
+
+@layer utilities {
+  .pb-safe {
+    padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+  }
+
+  .pt-safe {
+    padding-top: max(0.75rem, env(safe-area-inset-top));
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .bloom-surface {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(248, 215, 232, 0.85);
+    box-shadow: 0 4px 18px -6px rgba(89, 68, 84, 0.09);
+  }
+}
+
+/* Subtle decorative dot pattern across background */
+body {
+  background-image: radial-gradient(circle at 12% 8%, rgba(248, 215, 232, 0.45) 0%, transparent 40%),
+    radial-gradient(circle at 90% 18%, rgba(229, 221, 247, 0.42) 0%, transparent 42%),
+    radial-gradient(circle at 75% 88%, rgba(255, 247, 233, 0.7) 0%, transparent 45%);
+  background-attachment: fixed;
+  min-height: 100dvh;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-flower-sway,
+  .animate-bloom-pop,
+  .animate-fade-up,
+  .animate-pulse,
+  .animate-bounce {
+    animation: none !important;
+  }
+
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}
